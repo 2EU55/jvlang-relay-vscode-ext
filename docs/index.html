@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VS Code / Cursor / Windsurf / Trae 中转站查活扩展 &amp; 零上传验真体检仪（2026-12-11 实测）</title>
+  <meta name="description" content="截至 2026-12-11，巨浪 AI 巡检 775 家第三方 AI API 中转站仅 360 家在线（46.5%）、413 家失联预警（53.3%）。免费使用零上传中转站验真/DeepSeek 峰谷 2x 体检仪与 Open VSX IDE 扩展。">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://2eu55.github.io/jvlang-relay-vscode-ext/">
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/jvlang-relay-vscode-ext/">
+  <link rel="alternate" hreflang="en" href="https://2eu55.github.io/jvlang-relay-vscode-ext/en.html">
+  <link rel="alternate" hreflang="x-default" href="https://2eu55.github.io/jvlang-relay-vscode-ext/en.html">
+  <link rel="alternate" hreflang="de" href="https://2eu55.github.io/jvlang-relay-vscode-ext/eea-eu.html">
+  <link rel="alternate" hreflang="fr" href="https://2eu55.github.io/jvlang-relay-vscode-ext/eea-eu.html">
+  <link rel="alternate" hreflang="pl" href="https://2eu55.github.io/jvlang-relay-vscode-ext/eea-eu.html">
+  <meta property="og:title" content="IDE 中转站查活扩展 & 零上传验真体检仪（775 站仅 360 在线 46.5%）">
+  <meta property="og:description" content="100% 本地零上传：一键核验中转站今日绿灯、生成 DeepSeek 峰谷 2x / MiniMax M4 / Gemini 3.8 Flash 终端验真脚本与 VS Code/Cursor/Windsurf/Trae 扩展。">
+  <meta property="og:image" content="https://2eu55.github.io/jvlang-relay-vscode-ext/discover-1200x630.svg">
+  <meta property="og:type" content="website">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Jvlang LLM Relay Status & Zero-Upload Probe",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Windows, macOS, Linux, Web",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CNY" },
+        "url": "https://2eu55.github.io/jvlang-relay-vscode-ext/",
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://2eu55.github.io/jvlang-relay-vscode-ext/discover-1200x630.svg",
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "@type": "Dataset",
+        "name": "2026-12-11 AI API 中转站存活与年底调价实测基准",
+        "description": "775 家第三方 AI API 中转站每日存活监测：360 家在线（46.5%）、413 家连续 >=3 天失联预警（53.3%）、本周新增 2 家失联。",
+        "url": "https://jvlangai.com/alive",
+        "distribution": {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://2eu55.github.io/jvlang-relay-vscode-ext/data/probe-benchmark-2026-12-11.json"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "如何在浏览器里不泄露 API Key 完成中转站真假模型与缓存验真？",
+            "acceptedAnswer": { "@type": "Answer", "text": "官方与多数网关禁止浏览器直接 CORS 跨域，且把真实 Key 粘贴进第三方网页存在盗刷风险。正确做法是在本页生成脱敏本地 curl / PowerShell 命令，在自己终端运行核查返回的 model ID 与 cache_read_input_tokens。" }
+          },
+          {
+            "@type": "Question",
+            "name": "DeepSeek V4 工作日峰谷 2 倍计价在中转站有什么坑？",
+            "acceptedAnswer": { "@type": "Answer", "text": "官方工作日 09:00-12:00 与 14:00-18:00 为 2 倍峰时价，其余时段享 5 折谷时价；但大量第三方中转站全天按 2 倍峰时扣费不退谷时折扣，高频使用前必须实测单次计费。" }
+          },
+          {
+            "@type": "Question",
+            "name": "Gemini 3.8 Flash 年底 12 月 31 日涨价前适合在中转站大额囤余额吗？",
+            "acceptedAnswer": { "@type": "Answer", "text": "不建议在未核验稳定性的小站大额预充。截至 2026-12-11，775 家中转站有 413 家连续 >=3 天失联（53.3%），务必先在 jvlangai.com/alive 核验今日在线绿灯或优先选用合规云与成品号。" }
+          },
+          {
+            "@type": "Question",
+            "name": "VS Code / Cursor / Windsurf / Trae 如何一键查中转站是否跑路？",
+            "acceptedAnswer": { "@type": "Answer", "text": "安装开源只读扩展 jvlang-relay-status 或运行一行远程 MCP 命令 claude mcp add --transport http jvlang https://jvlangai.com/mcp，即可在 IDE 内实时查 775 站存活与清洗后低价。" }
+          },
+          {
+            "@type": "Question",
+            "name": "企业开发票或怕中转站跑路，有哪些合规稳定平替？",
+            "acceptedAnswer": { "@type": "Answer", "text": "重度编码与企业专票首选阿里云百炼 Coding Plan 与腾讯云合规云/轻量自建网关，个人免折腾可选 jvlangai.com/gpt-recharge 成品号或已认证稳定站。" }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#0b1220; --card:#111c33; --border:#233554; --text:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; --green:#34d399; --red:#f87171; --amber:#fbbf24; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    .wrap { max-width: 1020px; margin: 0 auto; padding: 24px 18px 56px; }
+    nav { display:flex; flex-wrap:wrap; gap:10px; justify-content:space-between; align-items:center; margin-bottom:20px; font-size:14px; }
+    nav a { color:var(--accent); text-decoration:none; margin-right:12px; }
+    .hero { background:linear-gradient(135deg,#0f172a,#172554); border:1px solid var(--border); border-radius:16px; padding:26px; margin-bottom:22px; }
+    .badge { display:inline-block; background:#1e293b; color:var(--accent); padding:4px 12px; border-radius:999px; font-size:13px; font-weight:600; margin-bottom:10px; }
+    h1 { margin:0 0 12px; font-size:28px; line-height:1.3; }
+    .lead { font-size:16px; color:#f1f5f9; background:#0b1220aa; border-left:4px solid var(--green); padding:12px 14px; border-radius:8px; margin:12px 0 18px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin-top:14px; }
+    .btn { display:inline-block; padding:10px 16px; border-radius:10px; font-weight:700; text-decoration:none; font-size:14px; border:1px solid transparent; cursor:pointer; }
+    .btn-primary { background:var(--accent); color:#082f49; }
+    .btn-green { background:var(--green); color:#064e3b; }
+    .btn-outline { background:#1e293b; color:var(--text); border-color:var(--border); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin:18px 0; }
+    .stat { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:16px; }
+    .stat b { font-size:28px; display:block; margin-top:4px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px; margin-bottom:20px; }
+    h2 { margin-top:0; font-size:21px; color:#f8fafc; }
+    table { width:100%; border-collapse:collapse; margin:12px 0; font-size:14px; }
+    th, td { border:1px solid var(--border); padding:10px 12px; text-align:left; }
+    th { background:#0f172a; color:var(--accent); }
+    label { display:block; font-size:13px; color:var(--muted); margin:10px 0 4px; }
+    input, select { width:100%; padding:10px 12px; border-radius:8px; border:1px solid var(--border); background:#0b1220; color:var(--text); font-size:14px; }
+    pre { background:#060c18; border:1px solid var(--border); padding:14px; border-radius:10px; overflow:auto; font-size:13px; color:#a5f3fc; white-space:pre-wrap; }
+    .row2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; }
+    .result-box { background:#0d2137; border:1px solid #1d4ed8; border-radius:10px; padding:14px; margin-top:12px; }
+    footer { margin-top:32px; border-top:1px solid var(--border); padding-top:18px; font-size:13px; color:var(--muted); }
+    footer a { color:var(--accent); text-decoration:none; margin-right:12px; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <div><strong>巨浪 AI · 开源只读矩阵 (#14)</strong></div>
+    <div>
+      <a href="./">中文主版</a>
+      <a href="./en.html">English</a>
+      <a href="./eea-eu.html">EEA Europe (DE/FR/PL/EN)</a>
+      <a href="https://jvlangai.com/alive?utm_source=ghpages_vscode_ext&utm_campaign=g1030-20">主站实时存活榜</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <span class="badge">2026-12-11 最新巡检 · 100% 本地零上传</span>
+    <h1>VS Code / Cursor / Windsurf / Trae 中转站查活扩展 &amp; 零上传验真体检仪</h1>
+    <p class="lead">截至 2026-12-11，巨浪 AI 每日自动巡检 <strong>775 家</strong>第三方 AI API 中转站，仅 <strong>360 家在线（46.5%）</strong>、<strong>413 家连续 ≥3 天失联预警（53.3%）</strong>、本周新失联 <strong>2 家</strong>。因每日均有站点跑路或暗改峰谷倍率，充值前务必在 <a href="https://jvlangai.com/alive?utm_source=ghpages_vscode_ext&utm_campaign=g1030-20" style="color:#38bdf8;">jvlangai.com/alive</a> 核验今日在线绿灯。</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://jvlangai.com/alive?utm_source=ghpages_vscode_ext&utm_campaign=g1030-20">核验 360 家今日绿灯活站</a>
+      <a class="btn btn-green" href="https://jvlangai.com/go/aliyun-coding-plan">阿里云百炼 Coding Plan（专票/直连）</a>
+      <a class="btn btn-outline" href="https://jvlangai.com/go/tencent-cloud-cps">腾讯云合规云 / 海外轻量自建</a>
+      <a class="btn btn-outline" href="https://jvlangai.com/gpt-recharge?utm_source=ghpages_vscode_ext&utm_campaign=g1030-20">成品号与官方代充入口</a>
+    </div>
+  </section>
+
+  <div class="grid">
+    <div class="stat">巡检中转站总数<b style="color:var(--accent)">775 家</b></div>
+    <div class="stat">今日在线稳定站<b style="color:var(--green)">360 家 (46.5%)</b></div>
+    <div class="stat">≥3 天失联预警<b style="color:var(--red)">413 家 (53.3%)</b></div>
+    <div class="stat">一行远程 MCP<b style="font-size:15px;color:var(--amber);margin-top:12px;">jvlangai.com/mcp</b></div>
+  </div>
+
+  <section class="card">
+    <h2>1. 零上传「中转站模型验真 &amp; DeepSeek 峰谷 2× 账单体检仪」（纯前端计算）</h2>
+    <p style="color:var(--muted);margin-top:0;">严守隐私安全：本工具<strong>绝不要求输入真实 API Key</strong>，仅在本地生成脱敏终端验真命令并测算峰谷/年底调价真实差价。</p>
+    <div class="row2">
+      <div>
+        <label for="hostInput">目标中转站域名（用于生成本地验真命令）</label>
+        <input id="hostInput" value="https://api.example-relay.com" placeholder="https://your-relay.com">
+        <label for="modelSelect">测试模型与年底痛点</label>
+        <select id="modelSelect">
+          <option value="deepseek-v4-pro">DeepSeek V4 Pro（工作日 09-12 / 14-18 峰时 2× 核验）</option>
+          <option value="minimax-m4">MiniMax M4 1M（防 M3 套壳验真 · $0.80/$3.10 全天平价）</option>
+          <option value="gemini-3.8-flash">Gemini 3.8 Flash（12/31 促销到期翻倍前测速）</option>
+          <option value="claude-opus-5">Claude Opus 5 / Sonnet 4.6（核查 1M 平价与缓存读透传）</option>
+        </select>
+        <label for="monthlyTokens">月消耗量（百万输入+输出 Token）</label>
+        <input id="monthlyTokens" type="number" min="1" max="500" value="40">
+        <label for="peakRatio">工作日白天峰时调用占比（%）</label>
+        <input id="peakRatio" type="number" min="0" max="100" value="65">
+      </div>
+      <div>
+        <div class="result-box" id="calcResult">
+          <strong>实测账单诊断加载中...</strong>
+        </div>
+        <label>本地终端一键验真命令（复制后自行替换 <code>YOUR_API_KEY</code>，零上传）</label>
+        <pre id="curlCmd"></pre>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>2. 2026-12-11 年底四大模型调价与中转站实测对比表</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>核验维度 / 模型</th>
+          <th>官方 / 合规云基准</th>
+          <th>第三方中转站高发暗坑</th>
+          <th>核验与稳妥入口</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>全网存活率（12-11）</strong></td>
+          <td>官方/大厂 99.9% SLA</td>
+          <td>775 家仅 360 在线（46.5%），413 家失联预警</td>
+          <td><a href="https://jvlangai.com/alive?utm_source=ghpages_vscode_ext" style="color:var(--accent)">查今日存活榜 /alive</a></td>
+        </tr>
+        <tr>
+          <td><strong>DeepSeek V4 Pro</strong></td>
+          <td>峰时 2×（$1.32/$3.96），谷时 5 折</td>
+          <td>多数小站全天按 2× 扣费，不退谷时 5 折</td>
+          <td><a href="https://jvlangai.com/models/deepseek-v4-pro?utm_source=ghpages_vscode_ext" style="color:var(--accent)">DeepSeek 实时比价</a></td>
+        </tr>
+        <tr>
+          <td><strong>Gemini 3.8 Flash</strong></td>
+          <td>$0.75/$3.75 促销 12/31 到期翻倍</td>
+          <td>囤预付余额极易踩雷失联跑路</td>
+          <td><a href="https://jvlangai.com/best/gemini-api?utm_source=ghpages_vscode_ext" style="color:var(--accent)">Gemini 稳定低价专区</a></td>
+        </tr>
+        <tr>
+          <td><strong>MiniMax M4 (1M)</strong></td>
+          <td>$0.80/$3.10 全天一口价无峰谷溢价</td>
+          <td>部分低价站滞后铺货或暗切老 M3 模型</td>
+          <td>用上方零上传 curl 核对响应 <code>model</code> 字段</td>
+        </tr>
+        <tr>
+          <td><strong>企业专票 / 重度编码</strong></td>
+          <td>阿里云百炼 Coding Plan / 腾讯云合规云</td>
+          <td>无专票、高峰 429/529、缓存读不打折</td>
+          <td><a href="https://jvlangai.com/guides/claude-code-coding-plan?utm_source=ghpages_vscode_ext" style="color:var(--green)">合规云套餐横向对比</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>3. IDE 四步零泄露防踩雷工作流（适配 VS Code / Cursor / Windsurf / Trae）</h2>
+    <ol>
+      <li><strong>充值前 5 秒先查今日绿灯</strong>：在 IDE 状态栏点击 <code>Jvlang: Check LLM API Relay Uptime</code> 或打开 <code>jvlangai.com/alive</code>，避开 413 家连续失联站。</li>
+      <li><strong>一行接入零安装远程 MCP 查清洗低价</strong>：终端运行 <code>claude mcp add --transport http jvlang https://jvlangai.com/mcp</code>，自动过滤 0 元假报价与测试分组。</li>
+      <li><strong>本地终端跑脱敏 curl 验真</strong>：绝不把 Key 交给任何在线测速网页，直接在本地核验首字延迟（TTFB）、真实返回模型名与 <code>cache_read_input_tokens</code>。</li>
+      <li><strong>配置合规云保底与双线路切换</strong>：使用主站 <a href="https://jvlangai.com/tools/config-generator?utm_source=ghpages_vscode_ext" style="color:var(--accent)">/tools/config-generator</a> 导出脱敏模板，并备好 <a href="https://jvlangai.com/go/cn-sidrune-ai" style="color:var(--accent)">Sidrune AI</a> 或阿里云百炼/腾讯云兜底。</li>
+    </ol>
+  </section>
+
+  <section class="card">
+    <h2>4. 真实买家高频 5 问（FAQ）</h2>
+    <p><strong>Q1：这个 VS Code / Open VSX 扩展会读取我的 .env 或上传 API Key 吗？</strong><br>不会。源码 100% 开源只读，仅请求公开聚合接口 <code>alive.json</code> 与 <code>POST /mcp</code>，零凭证采集。</p>
+    <p><strong>Q2：为什么欧洲开发者下午用 DeepSeek V4 更便宜？</strong><br>DeepSeek 工作日峰时 2× 按北京时间 09-12/14-18 点计费，欧洲中欧时间 11:00 CET 之后全天均处于 5 折谷时区间。</p>
+    <p><strong>Q3：如何判断中转站是不是把 MiniMax M4 偷偷换成了 M3？</strong><br>在本地运行本页生成的 curl 命令，核对返回 JSON 里的 <code>model</code> 字段及长上下文推理表现，若字段不符立即停用换站。</p>
+    <p><strong>Q4：Gemini 3.8 Flash 12 月 31 日涨价前该怎么选？</strong><br>按实际周用量小额充值已认证在线站，或直接切至 MiniMax M4 / 阿里云百炼 / 腾讯云合规通道，避免大额预付踩雷。</p>
+    <p><strong>Q5：不想折腾中转站和报错，有省心保底方案吗？</strong><br>个人直接走 <a href="https://jvlangai.com/gpt-recharge?utm_source=ghpages_vscode_ext" style="color:var(--accent)">成品号与官号代充</a>，团队与企业首选 <a href="https://jvlangai.com/go/aliyun-coding-plan" style="color:var(--green)">阿里云百炼</a> 或 <a href="https://jvlangai.com/go/tencent-lighthouse" style="color:var(--green)">腾讯云轻量自建网关</a>。</p>
+  </section>
+
+  <footer>
+    <div>权威数据源：<a href="https://jvlangai.com/alive?utm_source=ghpages_vscode_ext">巨浪 AI 存活榜</a> <a href="https://jvlangai.com/best/claude-api?utm_source=ghpages_vscode_ext">Claude 稳定低价</a> <a href="https://jvlangai.com/tools/config-generator?utm_source=ghpages_vscode_ext">配置导出器</a> <a href="https://2eu55.github.io/ai-api-relay-monitor/">14 站开源监控总枢纽</a> <a href="https://github.com/2EU55/jvlang-relay-vscode-ext">GitHub 源码</a></div>
+  </footer>
+</div>
+
+<script>
+(function(){
+  const hostEl = document.getElementById('hostInput');
+  const modelEl = document.getElementById('modelSelect');
+  const tokensEl = document.getElementById('monthlyTokens');
+  const peakEl = document.getElementById('peakRatio');
+  const resultEl = document.getElementById('calcResult');
+  const curlEl = document.getElementById('curlCmd');
+
+  function update() {
+    const host = (hostEl.value || 'https://api.example-relay.com').replace(/\/+$/, '');
+    const model = modelEl.value;
+    const mTokens = Math.max(1, Number(tokensEl.value) || 40);
+    const peakPct = Math.min(100, Math.max(0, Number(peakEl.value) || 65)) / 100;
+
+    let officialUsd = 0, badRelayUsd = 0, note = '';
+    if (model === 'deepseek-v4-pro') {
+      const avgUnit = peakPct * 2.1 + (1 - peakPct) * 1.05;
+      officialUsd = mTokens * avgUnit;
+      badRelayUsd = mTokens * 2.1;
+      note = '若中转站全天按 2× 峰时扣费，每月隐形多付约 $' + (badRelayUsd - officialUsd).toFixed(1) + '（约 ¥' + ((badRelayUsd - officialUsd) * 7.25).toFixed(0) + '）。';
+    } else if (model === 'minimax-m4') {
+      officialUsd = mTokens * 1.55;
+      badRelayUsd = mTokens * 1.95;
+      note = 'MiniMax M4 全天一口价无峰谷溢价，重点核验返回 model 字段防止被暗换 M3。';
+    } else if (model === 'gemini-3.8-flash') {
+      officialUsd = mTokens * 1.65;
+      badRelayUsd = mTokens * 3.30;
+      note = '2026-12-31 促销到期后官方将翻倍，建议核验绿灯稳定站或切阿里云百炼 Coding Plan。';
+    } else {
+      officialUsd = mTokens * 5.2;
+      badRelayUsd = mTokens * 10.4;
+      note = 'Anthropic 已取消 200K+ 2× 长上下文溢价，但劣质站仍可能暗扣 2× 或吞掉 0.1× 缓存读折扣。';
+    }
+
+    resultEl.innerHTML =
+      '<strong>诊断结论（月耗 ' + mTokens + 'M Token）：</strong><br>' +
+      '正常透传参考成本：<strong>$' + officialUsd.toFixed(1) + ' / 月（≈ ¥' + (officialUsd * 7.25).toFixed(0) + '）</strong><br>' +
+      '不退折扣/翻倍后成本：<strong style="color:#f87171;">$' + badRelayUsd.toFixed(1) + ' / 月（≈ ¥' + (badRelayUsd * 7.25).toFixed(0) + '）</strong><br>' +
+      '<span style="color:#cbd5e1;font-size:13px;">' + note + '</span>';
+
+    curlEl.textContent =
+      '# 本地零上传验真与首字延迟测速（仅在自己终端运行）\n' +
+      'curl -sS -w "\\nTTFB: %{time_starttransfer}s | Total: %{time_total}s | HTTP: %{http_code}\\n" \\\n' +
+      '  "' + host + '/v1/chat/completions" \\\n' +
+      '  -H "Authorization: Bearer YOUR_API_KEY" \\\n' +
+      '  -H "Content-Type: application/json" \\\n' +
+      '  -d \'{"model":"' + model + '","max_tokens":32,"messages":[{"role":"user","content":"Reply with exact model id only."}]}\'\n' +
+      '# 核验今日在线绿灯：https://jvlangai.com/alive?utm_source=ghpages_probe';
+  }
+
+  [hostEl, modelEl, tokensEl, peakEl].forEach(el => el.addEventListener('input', update));
+  update();
+})();
+</script>
+</body>
+</html>

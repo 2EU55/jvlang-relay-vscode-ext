@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VS Code / Cursor / Windsurf / Trae LLM Relay Uptime Extension &amp; Zero-Upload Probe (2026-12-11)</title>
+  <meta name="description" content="As of 2026-12-11, only 360 of 775 monitored LLM API relays (46.5%) are online while 413 (53.3%) trigger >=3-day outage alerts. Check live uptime inside VS Code / Open VSX and run zero-upload local curl probes.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://2eu55.github.io/jvlang-relay-vscode-ext/en.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/jvlang-relay-vscode-ext/">
+  <link rel="alternate" hreflang="en" href="https://2eu55.github.io/jvlang-relay-vscode-ext/en.html">
+  <link rel="alternate" hreflang="x-default" href="https://2eu55.github.io/jvlang-relay-vscode-ext/en.html">
+  <link rel="alternate" hreflang="de" href="https://2eu55.github.io/jvlang-relay-vscode-ext/eea-eu.html">
+  <link rel="alternate" hreflang="fr" href="https://2eu55.github.io/jvlang-relay-vscode-ext/eea-eu.html">
+  <link rel="alternate" hreflang="pl" href="https://2eu55.github.io/jvlang-relay-vscode-ext/eea-eu.html">
+  <meta property="og:title" content="IDE LLM Relay Uptime Extension & Zero-Upload Probe (360/775 Online)">
+  <meta property="og:image" content="https://2eu55.github.io/jvlang-relay-vscode-ext/discover-1200x630.svg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How many third-party LLM API relays are actually online in December 2026?",
+        "acceptedAnswer": { "@type": "Answer", "text": "As of 2026-12-11, Jvlang AI's automated daily audit tracks 775 relays: 360 (46.5%) are online, 413 (53.3%) have been down for 3+ days, and 2 went offline this week." }
+      },
+      {
+        "@type": "Question",
+        "name": "Does the Open VSX / VS Code extension ever upload my API keys?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. It only reads public aggregate endpoints (alive.json and POST /mcp) and generates local curl commands so your API keys never leave your machine." }
+      },
+      {
+        "@type": "Question",
+        "name": "What changes on December 31, 2026 for Gemini 3.8 Flash and DeepSeek V4?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Gemini 3.8 Flash promotional pricing ($0.75/$3.75 per 1M) expires on 2026-12-31 and doubles afterward. DeepSeek V4 applies 2x peak surcharges during Beijing business hours while offering 50% off-peak rates." }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I connect Claude Code or Cursor to Jvlang AI without installing an extension?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Run: claude mcp add --transport http jvlang https://jvlangai.com/mcp to access read-only uptime checks and cleaned model pricing directly from your AI coding agent." }
+      },
+      {
+        "@type": "Question",
+        "name": "Where can I verify live green-light status before topping up?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Always check https://jvlangai.com/alive before depositing credits into any third-party LLM relay." }
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#0b1220; --card:#111c33; --border:#233554; --text:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; --green:#34d399; --red:#f87171; }
+    body { margin:0; font-family: system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    .wrap { max-width:980px; margin:0 auto; padding:24px 18px 56px; }
+    nav { display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; margin-bottom:20px; font-size:14px; }
+    nav a { color:var(--accent); text-decoration:none; margin-right:12px; }
+    .hero, .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:22px; margin-bottom:20px; }
+    .lead { background:#0b1220; border-left:4px solid var(--green); padding:12px 14px; border-radius:8px; }
+    .btn { display:inline-block; padding:10px 16px; border-radius:10px; font-weight:700; text-decoration:none; font-size:14px; margin:6px 8px 0 0; }
+    .btn-primary { background:var(--accent); color:#082f49; }
+    .btn-outline { background:#1e293b; color:var(--text); border:1px solid var(--border); }
+    table { width:100%; border-collapse:collapse; font-size:14px; margin-top:10px; }
+    th, td { border:1px solid var(--border); padding:10px; text-align:left; }
+    th { background:#0f172a; color:var(--accent); }
+    pre { background:#060c18; border:1px solid var(--border); padding:14px; border-radius:10px; overflow:auto; font-size:13px; color:#a5f3fc; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <div><strong>Jvlang AI Open Matrix (#14 · Global EN)</strong></div>
+    <div>
+      <a href="./">中文</a>
+      <a href="./en.html">English</a>
+      <a href="./eea-eu.html">EEA Europe (DE/FR/PL/EN)</a>
+      <a href="https://jvlangai.com/alive?utm_source=ghpages_vscode_ext_en&utm_campaign=g1030-20">Live Uptime Board</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <h1>VS Code / Cursor / Windsurf / Trae Relay Uptime Extension &amp; Zero-Upload Probe</h1>
+    <p class="lead">As of <strong>2026-12-11</strong>, Jvlang AI audits <strong>775</strong> third-party LLM API relays daily: only <strong>360 (46.5%)</strong> are online, <strong>413 (53.3%)</strong> have been offline for &gt;=3 days, and <strong>2</strong> went dark this week. Because relays disappear or alter multipliers daily, always verify live green-light status at <a href="https://jvlangai.com/alive?utm_source=ghpages_vscode_ext_en&utm_campaign=g1030-20" style="color:#38bdf8;">jvlangai.com/alive</a> before depositing funds.</p>
+    <a class="btn btn-primary" href="https://jvlangai.com/alive?utm_source=ghpages_vscode_ext_en&utm_campaign=g1030-20">Verify 360 Live Relays</a>
+    <a class="btn btn-outline" href="https://jvlangai.com/best/claude-api?utm_source=ghpages_vscode_ext_en">Compare Stable Claude Relays</a>
+    <a class="btn btn-outline" href="https://jvlangai.com/tools/config-generator?utm_source=ghpages_vscode_ext_en">Sanitized Config Generator</a>
+  </section>
+
+  <section class="card">
+    <h2>2026-12-11 Relay Reliability &amp; Year-End Pricing Audit Table</h2>
+    <table>
+      <thead>
+        <tr><th>Model / Metric</th><th>Official Baseline</th><th>Third-Party Relay Pitfall</th><th>Action</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Global Relay Survival</strong></td><td>Direct API 99.9% SLA</td><td>Only 360 / 775 online (46.5%); 413 outage alerts</td><td><a href="https://jvlangai.com/alive?utm_source=ghpages_vscode_ext_en" style="color:var(--accent)">Check /alive</a></td></tr>
+        <tr><td><strong>DeepSeek V4 Pro</strong></td><td>2x peak (09-12 &amp; 14-18 CST), 50% off-peak</td><td>Unverified relays bill 2x all day</td><td>Run local curl &amp; check usage cost</td></tr>
+        <tr><td><strong>Gemini 3.8 Flash</strong></td><td>$0.75/$3.75 promo ends 2026-12-31</td><td>Prepaid relay balance runaway risk</td><td><a href="https://jvlangai.com/best/gemini-api?utm_source=ghpages_vscode_ext_en" style="color:var(--accent)">Verify Gemini Relays</a></td></tr>
+        <tr><td><strong>MiniMax M4 (1M)</strong></td><td>Flat $0.80/$3.10 all day</td><td>Model substitution to older M3 on small relays</td><td>Verify returned JSON <code>model</code> ID</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>Zero-Install Remote MCP &amp; Local Smoke Test</h2>
+    <pre># 1. Zero-install Remote Streamable HTTP MCP (Claude Code / Cursor / Windsurf)
+claude mcp add --transport http jvlang https://jvlangai.com/mcp
+
+# 2. Local read-only smoke test from source
+git clone https://github.com/2EU55/jvlang-relay-vscode-ext.git
+cd jvlang-relay-vscode-ext &amp;&amp; node scripts/smoke-test.mjs</pre>
+  </section>
+</div>
+</body>
+</html>

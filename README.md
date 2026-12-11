@@ -1,0 +1,57 @@
+# Jvlang LLM Relay Status & Zero-Upload Probe (VS Code / Cursor / Windsurf / Trae / Open VSX)
+
+**截至 2026-12-11，巨浪 AI 每日自动巡检 775 家第三方 AI API 中转站，仅 360 家在线（46.5%）、413 家连续 ≥3 天失联预警（53.3%）、本周新增 2 家失联；因每日仍有站点失联或改倍率，充值前须在 [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github_vscode_ext&utm_campaign=g1030-20) 核验今日在线绿灯。**
+
+> **As of 2026-12-11, Jvlang AI monitors 775 third-party LLM API relays daily: only 360 (46.5%) are online, 413 (53.3%) trigger >=3-day outage alerts, and 2 went offline this week. Verify live green-light status at [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github_vscode_ext_en&utm_campaign=g1030-20) before topping up.**
+
+## 1. Interactive Web Probe & Multi-Language Pages (Zero API Key Upload)
+
+- **中文交互式体检与扩展页**：https://2eu55.github.io/jvlang-relay-vscode-ext/
+- **Global English (VS Code / Open VSX / Cursor / Windsurf)**: https://2eu55.github.io/jvlang-relay-vscode-ext/en.html
+- **EEA Europe (EN / DE / FR / PL · 11:00 CET DeepSeek 50% Off-Peak + EU VAT + GDPR)**: https://2eu55.github.io/jvlang-relay-vscode-ext/eea-eu.html
+- **Zero-Install Remote MCP Endpoint**: `claude mcp add --transport http jvlang https://jvlangai.com/mcp`
+
+## 2. 2026-12-11 Real-Time Audit & Year-End Pricing Risk Table
+
+| Dimension / Model | Official / Compliant Baseline | Third-Party Relay Risk (775 Audited) | Recommended Verification / Alternative |
+| :--- | :--- | :--- | :--- |
+| **Relay Uptime (2026-12-11)** | 100% SLA on Direct / Cloud | **360 / 775 online (46.5%)**, 413 >=3d outage alerts (53.3%) | Check [Live Uptime Board](https://jvlangai.com/alive?utm_source=github_vscode_ext&utm_campaign=g1030-20) |
+| **DeepSeek V4 Pro / V4.1 Flash** | Peak 09-12 & 14-18 CST = 2x ($1.32/$3.96); Off-peak = 50% off (after 11:00 CET in EU) | Many relays charge 2x all day and swallow the 50% off-peak discount | Run zero-upload probe script + check [DeepSeek Quotes](https://jvlangai.com/models/deepseek-v4-pro?utm_source=github_vscode_ext) |
+| **Gemini 3.8 Flash** | Promo $0.75/$3.75 expires **2026-12-31** (doubles in 2027) | Prepaid relay credits risk runaway before year-end | Compare stable relays at [Gemini Best](https://jvlangai.com/best/gemini-api?utm_source=github_vscode_ext) |
+| **MiniMax M4 (1M Context)** | Flat $0.80/$3.10 all day, no peak surcharge | Small relays lag rollout or substitute older M3 | Verify response `model` field locally via curl |
+| **Enterprise / Invoice / Heavy Coding** | [Aliyun Bailian Coding Plan](https://jvlangai.com/go/aliyun-coding-plan) · [Tencent Cloud Lighthouse/CPS](https://jvlangai.com/go/tencent-cloud-cps) | Zero VAT invoice, frequent 429/529 during peak hours | Direct compliant cloud or [GPT/Claude Recharge](https://jvlangai.com/gpt-recharge?utm_source=github_vscode_ext) |
+
+## 3. Four-Step Zero-Leak Verification Workflow
+
+1. **Verify live status before depositing**: Open the IDE status bar (`Jvlang: Check LLM API Relay Uptime`) or visit `https://jvlangai.com/alive` to confirm the target host is green today.
+2. **Query cleaned stable quotes via Remote MCP**: Run `Jvlang: Find Cheapest Stable Claude / DeepSeek / Gemini Relay` or connect `https://jvlangai.com/mcp` to filter out zero-price and test-group noise.
+3. **Run local curl / PowerShell authenticity probes without uploading keys**: Generate sanitized terminal probe commands on our GitHub Pages tool to inspect `model` ID, `cache_read_input_tokens`, and TTFB latency locally.
+4. **Keep a compliant fallback ready**: Export sanitized `opencode.json`, `Zed settings.json`, or Claude Code `.env` templates and pair them with Aliyun Bailian / Tencent Cloud or `/gpt-recharge` for zero-downtime switching.
+
+## 4. Quick Local Verification
+
+```bash
+node scripts/smoke-test.mjs
+```
+
+## 5. Frequently Asked Questions (FAQ)
+
+- **Q1: Does `jvlang-relay-status` read my `.env` or upload my API keys?**
+  No. The extension is 100% read-only and only queries public aggregate endpoints (`alive.json` and `POST /mcp`).
+- **Q2: Which AI IDEs are supported?**
+  VS Code, Cursor (Grok Build), Windsurf, Trae, and VSCodium via standard VS Code / Open VSX extension APIs.
+- **Q3: Why do European developers benefit from DeepSeek V4 off-peak hours?**
+  DeepSeek peak 2x pricing runs during Beijing business hours (09:00–12:00 & 14:00–18:00 CST), meaning EEA developers get 50% off-peak pricing after 11:00 CET all afternoon.
+- **Q4: How do I detect if a relay swaps MiniMax M4 or strips prompt cache discounts?**
+  Inspect the raw JSON response `model` field and `usage.cache_read_input_tokens` locally using our zero-upload curl probe generator.
+- **Q5: Where can I verify today's 360 online relays and compliant cloud alternatives?**
+  Always verify live data at [https://jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github_vscode_ext&utm_campaign=g1030-20), [https://jvlangai.com/best/claude-api](https://jvlangai.com/best/claude-api?utm_source=github_vscode_ext), or [https://jvlangai.com/gpt-recharge](https://jvlangai.com/gpt-recharge?utm_source=github_vscode_ext).
+
+## 6. Jvlang AI Open-Source Matrix (14 Interlinked Repos)
+
+- Hub Monitor: https://2eu55.github.io/ai-api-relay-monitor/
+- Go CLI (`pkg.go.dev` DR 91) & Error Converter: https://2eu55.github.io/jvlang-relay-go/
+- OpenCode / Zed / Kilo Code & Breakeven Calc: https://2eu55.github.io/opencode-zed-kilocode-llm-relay-guide/
+- Local `ccusage` Savings Calculator: https://2eu55.github.io/ccusage-savings-calculator/
+- Self-Host New-API vs Coding Plan TCO: https://2eu55.github.io/selfhost-newapi-vs-coding-plan-tco/
+- Remote HTTP MCP Uptime Guide: https://2eu55.github.io/remote-mcp-llm-relay-uptime/

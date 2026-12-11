@@ -1,0 +1,55 @@
+{
+  "name": "jvlang-relay-status",
+  "displayName": "Jvlang LLM Relay Status & Price Check",
+  "description": "Read-only VS Code / Cursor / Windsurf / Trae / Open VSX extension to check daily uptime across 775 third-party LLM API relays (360 online / 46.5%, 413 outage alerts) and compare stable Claude/Codex/Gemini/DeepSeek pricing via jvlangai.com without uploading any API keys.",
+  "version": "0.1.0",
+  "publisher": "jvlangai",
+  "license": "MIT",
+  "homepage": "https://2eu55.github.io/jvlang-relay-vscode-ext/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/2EU55/jvlang-relay-vscode-ext"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other",
+    "Programming Languages"
+  ],
+  "keywords": [
+    "llm",
+    "claude-code",
+    "cursor",
+    "windsurf",
+    "trae",
+    "open-vsx",
+    "api-relay",
+    "uptime",
+    "mcp",
+    "deepseek"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "jvlang.checkRelayStatus",
+        "title": "Jvlang: Check LLM API Relay Uptime (775 Monitored)"
+      },
+      {
+        "command": "jvlang.findCheapestRelay",
+        "title": "Jvlang: Find Cheapest Stable Claude / DeepSeek / Gemini Relay"
+      },
+      {
+        "command": "jvlang.exportSanitizedConfig",
+        "title": "Jvlang: Export Sanitized OpenCode / Zed / Claude Code Config"
+      }
+    ]
+  },
+  "scripts": {
+    "smoke": "node scripts/smoke-test.mjs"
+  }
+}

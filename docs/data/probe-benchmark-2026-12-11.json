@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-11",
+  "source": "https://jvlangai.com/alive",
+  "mcpEndpoint": "https://jvlangai.com/mcp",
+  "summary": {
+    "monitoredRelays": 775,
+    "onlineRelays": 360,
+    "onlineRatePct": 46.5,
+    "recentOutageCount": 2,
+    "outageAlert3dPlus": 413,
+    "outageAlertPct": 53.3
+  },
+  "yearEndPricingAlerts": [
+    {
+      "model": "DeepSeek V4 Pro / V4.1 Flash",
+      "officialRule": "Workday peak 09:00-12:00 & 14:00-18:00 CST is 2x ($1.32/$3.96 per 1M); off-peak is 50% off (after 11:00 CET in Europe).",
+      "relayRisk": "Many unverified third-party relays charge peak 2x all day without passing through the 50% off-peak discount."
+    },
+    {
+      "model": "Google Gemini 3.8 Flash",
+      "officialRule": "Promo pricing ($0.75/$3.75 per 1M) expires 2026-12-31 and doubles afterward.",
+      "relayRisk": "Prepaid relay credits carry runaway risk (53.3% outage alert rate); verify green-light status before topping up."
+    },
+    {
+      "model": "MiniMax M4 (1M Context)",
+      "officialRule": "Flat $0.80/$3.10 per 1M all day with no peak surcharge.",
+      "relayRisk": "Small relays lag on rollout and occasionally route MiniMax M4 requests to older M3 endpoints; verify response headers/model ID."
+    }
+  ],
+  "compatibleIdes": [
+    "VS Code",
+    "Cursor / Grok Build",
+    "Windsurf",
+    "Trae",
+    "VSCodium (Open VSX)"
+  ],
+  "verifyBeforeTopUp": "https://jvlangai.com/alive?utm_source=vscode_ext_json&utm_campaign=g1030-20"
+}
