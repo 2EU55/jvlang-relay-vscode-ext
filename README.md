@@ -55,3 +55,6 @@ node scripts/smoke-test.mjs
 - Local `ccusage` Savings Calculator: https://2eu55.github.io/ccusage-savings-calculator/
 - Self-Host New-API vs Coding Plan TCO: https://2eu55.github.io/selfhost-newapi-vs-coding-plan-tco/
 - Remote HTTP MCP Uptime Guide: https://2eu55.github.io/remote-mcp-llm-relay-uptime/
+
+<!-- JVLANG-SYNC-2026-12-12-W50 -->
+> **2026-12-12 Live Benchmark Sync**: 356/776 LLM relays online (45.9%) · 95,881 outlier-cleaned quotes across 318 models (GPT-6.3 Astra `$8/$40` official vs `$4/$20` floor, Gemini 4 Argon 72h sunset) → Live Uptime: [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github&utm_campaign=g1030-05) | FX Auditor: [jvlangai.com/tools/relay-rate-auditor](https://jvlangai.com/tools/relay-rate-auditor?utm_source=github&utm_campaign=g1030-05) | Turnkey Plans: [jvlangai.com/gpt-recharge](https://jvlangai.com/gpt-recharge?utm_source=github&utm_campaign=g1030-05) (WeChat: `2EU5`)
