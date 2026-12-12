@@ -1,5 +1,9 @@
 # Jvlang LLM Relay Status & Zero-Upload Probe (VS Code / Cursor / Windsurf / Trae / Open VSX)
 
+<!-- JVLANG_W54_SYNC -->
+> **2026-12-12 Live Telemetry (776 Relays · 356 Online 45.9%)**: [GPT-6.3 Astra ($8/$40) Live Quotes](https://jvlangai.com/models/gpt-6-3-astra?utm_source=github_readme&utm_campaign=g1030-14) · [Gemini 4 Argon 12/15 Sunset Alternatives](https://jvlangai.com/models/gemini-4-neon?utm_source=github_readme&utm_campaign=g1030-14) · [26.9KB Zero-Upload Anti-Nerf Detector](https://jvlangai.com/tools/fake-model-detector-prompts?utm_source=github_readme&utm_campaign=g1030-14) · [776-Relay Green-Light Board (/alive)](https://jvlangai.com/alive?utm_source=github_readme&utm_campaign=g1030-14)
+<!-- /JVLANG_W54_SYNC -->
+
 **截至 2026-12-11，巨浪 AI 每日自动巡检 775 家第三方 AI API 中转站，仅 360 家在线（46.5%）、413 家连续 ≥3 天失联预警（53.3%）、本周新增 2 家失联；因每日仍有站点失联或改倍率，充值前须在 [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github_vscode_ext&utm_campaign=g1030-20) 核验今日在线绿灯。**
 
 > **As of 2026-12-11, Jvlang AI monitors 775 third-party LLM API relays daily: only 360 (46.5%) are online, 413 (53.3%) trigger >=3-day outage alerts, and 2 went offline this week. Verify live green-light status at [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github_vscode_ext_en&utm_campaign=g1030-20) before topping up.**
