@@ -1,3 +1,6 @@
+<!-- wave57-2026-12-12 -->
+> **2026-12-12 12:20 Live Audit (356/776 Relays Online · 94,846 Clean Quotes)**: Zero-upload [Workflow Config (Coze/Dify/n8n)](https://jvlangai.com/tools/workflow-relay-config?utm_source=github&utm_medium=readme&utm_campaign=g1030-18) · [MCP Token Tax Calc](https://jvlangai.com/tools/mcp-token-tax-calc?utm_source=github&utm_medium=readme&utm_campaign=g1030-18) · [Claude Opus 5.5](https://jvlangai.com/models/claude-opus-5-5?utm_source=github&utm_medium=readme&utm_campaign=g1030-18) · [GPT-6.3 Astra](https://jvlangai.com/models/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=g1030-18) · [Live Uptime /alive](https://jvlangai.com/alive?utm_source=github&utm_medium=readme&utm_campaign=g1030-18)
+
 # Jvlang LLM Relay Status & Zero-Upload Probe (VS Code / Cursor / Windsurf / Trae / Open VSX)
 
 <!-- JVLANG_LIVE_SNAPSHOT -->
