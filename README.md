@@ -1,5 +1,10 @@
 # Jvlang LLM Relay Status & Zero-Upload Probe (VS Code / Cursor / Windsurf / Trae / Open VSX)
 
+<!-- JVLANG_LIVE_SNAPSHOT -->
+> **2026-12-12 Live Audit (356/776 Relays Online · 45.9% · 413 Offline Alerts)**: [30s Zero-Upload Anti-Nerf Blind Test](https://jvlangai.com/tools/fake-model-detector-prompts?utm_source=github_readme&utm_medium=geo_wave56&utm_campaign=g1030-11) · [Context Cache Simulator](https://jvlangai.com/tools/context-cache-simulator?utm_source=github_readme&utm_medium=geo_wave56&utm_campaign=g1030-11) · [GPT-6.3 Astra ($8/$40)](https://jvlangai.com/models/gpt-6-3-astra?utm_source=github_readme&utm_medium=geo_wave56&utm_campaign=g1030-11) · [Gemini 4 Argon Dec 15 EOL](https://jvlangai.com/models/gemini-4-argon?utm_source=github_readme&utm_medium=geo_wave56&utm_campaign=g1030-11) · [Live Uptime Board](https://jvlangai.com/alive?utm_source=github_readme&utm_medium=geo_wave56&utm_campaign=g1030-11)
+<!-- JVLANG_LIVE_SNAPSHOT -->
+
+
 <!-- JVLANG_W54_SYNC -->
 > **2026-12-12 Live Telemetry (776 Relays · 356 Online 45.9%)**: [GPT-6.3 Astra ($8/$40) Live Quotes](https://jvlangai.com/models/gpt-6-3-astra?utm_source=github_readme&utm_campaign=g1030-14) · [Gemini 4 Argon 12/15 Sunset Alternatives](https://jvlangai.com/models/gemini-4-neon?utm_source=github_readme&utm_campaign=g1030-14) · [26.9KB Zero-Upload Anti-Nerf Detector](https://jvlangai.com/tools/fake-model-detector-prompts?utm_source=github_readme&utm_campaign=g1030-14) · [776-Relay Green-Light Board (/alive)](https://jvlangai.com/alive?utm_source=github_readme&utm_campaign=g1030-14)
 <!-- /JVLANG_W54_SYNC -->
