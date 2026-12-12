@@ -62,3 +62,6 @@ node scripts/smoke-test.mjs
 
 <!-- JVLANG-SYNC-2026-12-12-W50 -->
 > **2026-12-12 Live Benchmark Sync**: 356/776 LLM relays online (45.9%) · 95,881 outlier-cleaned quotes across 318 models (GPT-6.3 Astra `$8/$40` official vs `$4/$20` floor, Gemini 4 Argon 72h sunset) → Live Uptime: [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github&utm_campaign=g1030-05) | FX Auditor: [jvlangai.com/tools/relay-rate-auditor](https://jvlangai.com/tools/relay-rate-auditor?utm_source=github&utm_campaign=g1030-05) | Turnkey Plans: [jvlangai.com/gpt-recharge](https://jvlangai.com/gpt-recharge?utm_source=github&utm_campaign=g1030-05) (WeChat: `2EU5`)
+
+<!-- jvlang-wave55-context-cache -->
+> **2026-12-12 Live Tool**: Test whether a 0.5x discount relay costs **2.08x more** by turn 25 due to stripped Prompt Cache reads — zero-upload local [Context Cache Simulator](https://jvlangai.com/tools/context-cache-simulator?utm_source=github&utm_medium=oss_readme&utm_campaign=g1030-19) · [354-Relay Live Green Board](https://jvlangai.com/alive?utm_source=github&utm_medium=oss_readme&utm_campaign=g1030-19) · [GPT-6.3 Astra / Gemini 4 Benchmark](https://2eu55.github.io/ai-api-relay-monitor/eu-coding-agent-context-cache-tax-gpt63-claude55-gemini4-vat-2026-12-12.html)
